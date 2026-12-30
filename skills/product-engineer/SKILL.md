@@ -8,15 +8,18 @@ The method of the book *The Product Engineer*. A request passes through five ste
 
 ## The steps
 
-| Step | What happens | Skill |
+| Step | What happens | Skills |
 |---|---|---|
+| Sort | Decide how much asking the request needs | `sort-the-request` |
 | Ask why | Get the reason, the expected result and the people with a view before anything is built | `ask-why-first` |
-| Listen | Collect the views of the people involved, each kept separate | planned |
-| Agree | Settle what the words mean, settle disagreements, set goals and non-goals | planned |
-| Write | Requirements with examples and acceptance checks that an agent can build from | planned |
-| Build and check | Hand over, review the intent, show the result back to the people who asked | planned |
+| Brief and show | Brief an agent, build something small, show it to someone | `write-the-product-brief`, `build-small-and-show` |
+| Listen | Collect the views of the people involved, each kept separate | `map-the-stakeholders`, `interview-one-person` |
+| Agree | Settle what the words mean, settle disagreements, record the decision | `compare-the-meanings`, `settle-the-meaning`, `record-the-decision` |
+| Choose | Find options, assess them, test beliefs and flows | `widen-the-options`, `assess-the-option`, `state-the-belief`, `prototype-a-question`, `walk-the-flow` |
+| Write | Requirements and scenarios that people agree to and an agent can build from | `write-requirements`, `scenarios`, `ux-for-agents`, `context-and-memory` |
+| Build and check | Review the plan, decide what runs unwatched, learn from use | `review-the-plan`, `software-factory`, `learn-from-use` |
 
-Start with `ask-why-first`. For a step marked planned, say that its skill is not published yet and help with the step directly, under the rules below.
+Start with `sort-the-request`, or with `ask-why-first` when the request is already open. To find out which skills the person still lacks, use `find-my-skill-gaps`.
 
 ## Rules for every step
 
