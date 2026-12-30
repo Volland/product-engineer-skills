@@ -1,0 +1,7 @@
+{
+  "name": "product-engineer",
+  "description": "Agent skills from the book The Product Engineer: ask why before building, collect the views of the people involved, settle what a request means, and write requirements an agent can build from.",
+  "version": "0.1.0",
+  "author": { "name": "Volodymyr Pavlyshyn" },
+  "license": "MIT"
+}
